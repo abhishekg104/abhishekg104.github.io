@@ -3,59 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Abhishek Gupta – Web developer, AI &amp; ML student</title>
-<meta name="description" content="Portfolio of Abhishek Gupta, B.Tech CSE (AI &amp; ML) student building full-stack web apps.">
+<title>Abhishek Gupta – Full-stack web developer</title>
+<meta name="description" content="Portfolio of Abhishek Gupta, B.Tech (AI &amp; ML) graduate building full-stack web apps with React, Node.js and MongoDB.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#eef1f6; --ink:#16204a; --muted:#4b5575; --line:#c9d0e0;
-  --accent:#f2a900; --accent-ink:#16204a; --card:#ffffff;
-}
-@media (prefers-color-scheme:dark){
-  :root{--bg:#10162e; --ink:#eaedf7; --muted:#a3acc9; --line:#2a345c; --card:#18204a; --accent-ink:#10162e;}
-}
+:root{--bg:#eef1f6;--ink:#16204a;--muted:#4b5575;--line:#c9d0e0;--accent:#f2a900;--accent-ink:#16204a;--card:#fff;--green:#1a9b55}
+@media (prefers-color-scheme:dark){:root{--bg:#10162e;--ink:#eaedf7;--muted:#a3acc9;--line:#2a345c;--card:#18204a;--accent-ink:#10162e;--green:#4cd58a}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.wrap{max-width:880px;margin:0 auto;padding:0 1.25rem}
+.wrap{max-width:980px;margin:0 auto;padding:0 1.25rem}
 h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
 nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
 nav .wrap{display:flex;gap:1.25rem;overflow-x:auto;padding-top:.8rem;padding-bottom:.8rem;white-space:nowrap}
 nav a{text-decoration:none;color:var(--muted);font-weight:500}
 nav a:hover{color:var(--ink)}
-.hero{padding:4.5rem 0 3.5rem}
+.hero{padding:4rem 0 3.5rem}
+.badge{display:inline-flex;align-items:center;gap:.5rem;padding:.3rem .85rem;border:1px solid var(--line);border-radius:99px;background:var(--card);font-size:.92rem;font-weight:500;margin-bottom:1.25rem}
+.badge i{width:.6rem;height:.6rem;border-radius:50%;background:var(--green)}
 .hero h1{font-size:clamp(3rem,11vw,6.5rem);font-weight:800;letter-spacing:-.03em}
-.hero h1 span{display:inline;background:linear-gradient(transparent 62%,var(--accent) 62%,var(--accent) 92%,transparent 92%)}
-.hero p{max-width:34rem;font-size:1.2rem;color:var(--muted);margin:1.5rem 0 2rem}
+.hero h1 span{background:linear-gradient(transparent 62%,var(--accent) 62%,var(--accent) 92%,transparent 92%)}
+.hero p{max-width:36rem;font-size:1.2rem;color:var(--muted);margin:1.5rem 0 2rem}
 .btns{display:flex;flex-wrap:wrap;gap:.75rem}
-.btn{display:inline-block;padding:.7rem 1.2rem;border:2px solid var(--ink);border-radius:6px;font-weight:500;text-decoration:none}
+.btn{display:inline-block;padding:.7rem 1.2rem;border:2px solid var(--ink);border-radius:6px;font-weight:500;text-decoration:none;transition:transform .15s}
 .btn.main{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .btn:hover{transform:translateY(-2px)}
+.btn.sm{padding:.4rem .85rem;font-size:.95rem}
 section{padding:3rem 0;border-top:1px solid var(--line)}
 section h2{font-size:2rem;margin-bottom:1.5rem}
-.role{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1rem}
-.role h3{font-size:1.3rem}
 .when{color:var(--muted)}
 ul{padding-left:1.1rem;margin:.6rem 0 0}
 li{margin:.3rem 0}
-.project{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:4px;padding:1.4rem 1.5rem;margin-bottom:1.25rem}
-.stack{display:flex;flex-wrap:wrap;gap:.4rem;margin:.7rem 0 0;padding:0;list-style:none}
-.stack li{margin:0;font-size:.9rem;padding:.15rem .6rem;border:1px solid var(--line);border-radius:99px;color:var(--muted)}
-.links{margin-top:.9rem;display:flex;gap:1.1rem;flex-wrap:wrap}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem}
-.skills h3{font-size:1.1rem;margin-bottom:.4rem}
-.skills p{margin:0;color:var(--muted)}
-.edu{display:grid;gap:1rem}
-.edu div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem 1rem}
-.edu strong{font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:1.5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 28px rgba(22,32,74,.15)}
+.shot{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,var(--ink),#3b4a8a);display:grid;place-items:center;color:#fff;font:800 1.6rem "Bricolage Grotesque",sans-serif;text-align:center;padding:1rem}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.body{padding:1.25rem 1.4rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.body h3{font-size:1.35rem}
+.body .when{font-size:.92rem;margin:.2rem 0 .6rem}
+.body p{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.9rem 0 0;padding:0;list-style:none}
+.chips li{margin:0;font-size:.88rem;padding:.15rem .65rem;border:1px solid var(--line);border-radius:99px;color:var(--muted)}
+.links{margin-top:auto;padding-top:1.1rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem}
+.skills h3{font-size:1.1rem;margin-bottom:.2rem}
+.timeline{border-left:3px solid var(--accent);padding-left:1.25rem;display:grid;gap:1.4rem}
+.timeline h3{font-size:1.2rem}
+.timeline p{margin:.1rem 0}
 footer{padding:3rem 0 4rem;border-top:1px solid var(--line)}
 footer h2{font-size:2.4rem;margin-bottom:1rem}
-footer a.mail{font-size:1.25rem;font-weight:500}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+footer .btns{margin:1.25rem 0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover,.card:hover{transform:none}.btn,.card{transition:none}}
 </style>
 </head>
 <body>
@@ -65,11 +68,13 @@ footer a.mail{font-size:1.25rem;font-weight:500}
 </div></nav>
 
 <header class="hero"><div class="wrap">
+  <span class="badge"><i></i>Open to fresher roles</span>
   <h1>Abhishek <span>Gupta</span></h1>
-  <p>I build web apps from the interface to the database. Final-year B.Tech student in AI &amp; ML, based in Ghaziabad.</p>
+  <p>I build web apps from the interface to the database. B.Tech graduate in AI &amp; ML, based in Ghaziabad.</p>
   <div class="btns">
-    <a class="btn main" href="#projects">See my projects</a>
-    <a class="btn" href="Abhishek_Gupta_Resume.pdf" download>Download resume</a>
+    <a class="btn main" href="Abhishek_Gupta_Resume.pdf" download>Download resume</a>
+    <a class="btn main" href="mailto:abhishekgupta28042004@gmail.com">Email me</a>
+    <a class="btn" href="#projects">See my projects</a>
     <a class="btn" href="https://github.com/abhishekg104" target="_blank" rel="noopener">GitHub</a>
     <a class="btn" href="https://linkedin.com/in/abhishek-gupta-9a64b5273" target="_blank" rel="noopener">LinkedIn</a>
   </div>
@@ -78,61 +83,105 @@ footer a.mail{font-size:1.25rem;font-weight:500}
 <main>
 <section id="about"><div class="wrap">
   <h2>About me</h2>
-  <p>I’m a B.Tech student in AI &amp; ML who likes turning ideas into working web applications. I completed a front-end internship with AICTE &amp; Edunet Foundation and built projects that solve real problems, from a hackathon travel site to an AI website builder with payments and a live code editor. I’m looking for a fresher role in web or software development where I can keep learning and shipping.</p>
+  <p>I’m a B.Tech graduate in AI &amp; ML who likes turning ideas into working web applications. I completed a front-end internship with AICTE &amp; Edunet Foundation and built projects that solve real problems, from a hackathon travel site to an AI website builder with payments and a live code editor. I’m looking for a fresher role in web or software development where I can keep learning and shipping.</p>
 </div></section>
 
 <section id="projects"><div class="wrap">
   <h2>Projects</h2>
+  <div class="grid">
 
-  <article class="project">
-    <div class="role"><h3>Zeus AI – AI website builder</h3><span class="when">Final-year project, 2026</span></div>
-    <p>Users describe a website in plain words and get a complete site, with a live code editor and real-time preview.</p>
-    <ul>
-      <li>Stripe payments for credit purchases.</li>
-      <li>Firebase authentication for sign-in.</li>
-      <li>Research paper published in IJARSCT (April 2026).</li>
-    </ul>
-    <ul class="stack"><li>React.js</li><li>Node.js</li><li>MongoDB</li><li>Firebase Auth</li><li>Stripe</li></ul>
-    <div class="links"><a href="#" target="_blank" rel="noopener">Live site</a><a href="#" target="_blank" rel="noopener">Source code</a></div>
-  </article>
+    <article class="card">
+      <div class="shot">Zeus AI<img src="https://raw.githubusercontent.com/abhishekg104/zeus/main/client/src/assets/11.png" alt="Zeus AI landing page" loading="lazy" onerror="this.remove()"></div>
+      <div class="body">
+        <h3>Zeus AI – website builder</h3>
+        <div class="when">Final-year project, 2026</div>
+        <p>Turns a plain-language prompt into a complete website, with a live code editor, preview, one-click deploy and credit-based billing.</p>
+        <ul>
+          <li>Stripe checkout and webhooks for credits; Firebase sign-in.</li>
+          <li>Research paper published in IJARSCT (April 2026).</li>
+        </ul>
+        <ul class="chips"><li>React</li><li>Tailwind</li><li>Redux Toolkit</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Firebase Auth</li><li>Stripe</li></ul>
+        <div class="links">
+          <a class="btn main sm" href="https://zeus-bay-omega.vercel.app" target="_blank" rel="noopener">Live site</a>
+          <a class="btn sm" href="https://github.com/abhishekg104/zeus" target="_blank" rel="noopener">Source code</a>
+          <a class="btn sm" href="http://www.ijarsct.co.in/Paper33756.pdf" target="_blank" rel="noopener">Paper</a>
+        </div>
+      </div>
+    </article>
 
-  <article class="project">
-    <div class="role"><h3>Travelling website</h3><span class="when">Hackathon project, 2024</span></div>
-    <p>A travel site showing destinations, reviews and booking options, built during a hackathon and presented live.</p>
-    <ul>
-      <li>Responsive layout that works on phones and desktops.</li>
-    </ul>
-    <ul class="stack"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
-    <div class="links"><a href="#" target="_blank" rel="noopener">Live site</a><a href="#" target="_blank" rel="noopener">Source code</a></div>
-  </article>
+    <article class="card">
+      <div class="shot">Travel Explorer<img src="images/travel-explorer.png" alt="Travel Explorer destination page" loading="lazy" onerror="this.remove()"></div>
+      <div class="body">
+        <h3>Travel Explorer</h3>
+        <div class="when">Hackathon project, 2024</div>
+        <p>Search a city to see photos, current weather with a 3-day forecast and a map of nearby attractions. Users can sign up, save favorites, write reviews and request bookings from a dashboard.</p>
+        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Vercel functions</li><li>Supabase</li><li>Leaflet</li></ul>
+        <div class="links">
+          <a class="btn main sm" href="https://github.com/abhishekg104/Travel_explorer" target="_blank" rel="noopener">Source code</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="shot">To-Do App (MERN)<img src="images/todo-app.png" alt="To-do app task list" loading="lazy" onerror="this.remove()"></div>
+      <div class="body">
+        <h3>To-Do App</h3>
+        <div class="when">Full-stack project</div>
+        <p>Register and log in with JWT authentication, then add, delete and update tasks with priority and status. Each user sees only their own tasks.</p>
+        <ul class="chips"><li>React</li><li>Tailwind</li><li>Node.js</li><li>Express</li><li>MongoDB Atlas</li><li>JWT</li><li>Render</li></ul>
+        <div class="links">
+          <a class="btn main sm" href="https://todo-frontend-g1rr.onrender.com" target="_blank" rel="noopener">Live site</a>
+          <a class="btn sm" href="https://github.com/abhishekg104/todo_app" target="_blank" rel="noopener">Source code</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="shot">Netflix Clone<img src="images/netflix-clone.png" alt="Netflix clone home page" loading="lazy" onerror="this.remove()"></div>
+      <div class="body">
+        <h3>Netflix Clone</h3>
+        <div class="when">Front-end project</div>
+        <p>A Netflix home page and profile page in plain HTML, CSS and JavaScript, with a navbar that turns solid on scroll, hover cards, scrollable movie rows and a responsive layout.</p>
+        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        <div class="links">
+          <a class="btn main sm" href="https://github.com/abhishekg104/Netflix-clone" target="_blank" rel="noopener">Source code</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
 </div></section>
 
 <section id="experience"><div class="wrap">
   <h2>Experience</h2>
-  <div class="role"><h3>Front-end web development intern</h3><span class="when">2025, 6 weeks, virtual</span></div>
-  <p class="when" style="margin:.2rem 0 0">AICTE &amp; Edunet Foundation</p>
-  <ul>
-    <li>Built responsive web interfaces with HTML, CSS and JavaScript.</li>
-    <li>Worked on projects covering UI/UX, cross-browser support and performance.</li>
-  </ul>
+  <div class="timeline">
+    <div>
+      <h3>Front-end web development intern</h3>
+      <p class="when">AICTE &amp; Edunet Foundation · 2025 · 6 weeks, virtual</p>
+      <ul>
+        <li>Built responsive web interfaces with HTML, CSS and JavaScript.</li>
+        <li>Worked on projects covering UI/UX, cross-browser support and performance.</li>
+      </ul>
+    </div>
+  </div>
 </div></section>
 
 <section id="skills"><div class="wrap">
   <h2>Skills</h2>
   <div class="skills">
-    <div><h3>Languages</h3><p>HTML5, CSS3, JavaScript, Python, C</p></div>
-    <div><h3>Frameworks</h3><p>React.js, Node.js, Express.js</p></div>
-    <div><h3>Databases</h3><p>MongoDB, SQL</p></div>
-    <div><h3>Tools</h3><p>Git, VS Code, Vercel</p></div>
+    <div><h3>Languages</h3><ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Python</li><li>C</li></ul></div>
+    <div><h3>Frameworks</h3><ul class="chips"><li>React.js</li><li>Node.js</li><li>Express.js</li><li>Tailwind</li></ul></div>
+    <div><h3>Databases</h3><ul class="chips"><li>MongoDB</li><li>SQL</li></ul></div>
+    <div><h3>Tools</h3><ul class="chips"><li>Git</li><li>VS Code</li><li>Vercel</li></ul></div>
   </div>
 </div></section>
 
 <section id="education"><div class="wrap">
   <h2>Education</h2>
-  <div class="edu">
-    <div><strong>B.Tech, CSE (AI &amp; ML) – Sunderdeep Engineering College, Ghaziabad</strong><span class="when">CGPA 6.92</span></div>
-    <div><strong>Class XII (CBSE) – Police Modern Senior Secondary School</strong><span class="when">74.5%</span></div>
-    <div><strong>Class X (CBSE) – Police Modern Senior Secondary School</strong><span class="when">65%</span></div>
+  <div class="timeline">
+    <div><h3>B.Tech, CSE (AI &amp; ML)</h3><p class="when">Sunderdeep Engineering College, Ghaziabad · CGPA 6.92</p></div>
+    <div><h3>Class XII (CBSE)</h3><p class="when">Police Modern Senior Secondary School · 74.5%</p></div>
+    <div><h3>Class X (CBSE)</h3><p class="when">Police Modern Senior Secondary School · 65%</p></div>
   </div>
 </div></section>
 
@@ -141,7 +190,7 @@ footer a.mail{font-size:1.25rem;font-weight:500}
   <ul>
     <li>Web Development Certification, GeeksForGeeks (2024)</li>
     <li>Full Stack Development Certification, DevTown (2025)</li>
-    <li>Hackathon participant: built and presented the Travelling website.</li>
+    <li>Hackathon participant: built and presented the Travel Explorer website.</li>
     <li>Research paper: “Zeus AI: A Natural Language-Driven Website Builder Platform with Multi-API Orchestration and Real-Time Code Synthesis”, IJARSCT, Volume 6, Issue 12, April 2026 (ISSN 2581-9429).</li>
   </ul>
 </div></section>
@@ -150,7 +199,11 @@ footer a.mail{font-size:1.25rem;font-weight:500}
 <footer id="contact"><div class="wrap">
   <h2>Let’s work together</h2>
   <p>Open to fresher roles in web and software development. Email is the fastest way to reach me.</p>
-  <p><a class="mail" href="mailto:abhishekgupta28042004@gmail.com">abhishekgupta28042004@gmail.com</a></p>
+  <div class="btns">
+    <a class="btn main" href="mailto:abhishekgupta28042004@gmail.com">abhishekgupta28042004@gmail.com</a>
+    <a class="btn" href="https://linkedin.com/in/abhishek-gupta-9a64b5273" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/abhishekg104" target="_blank" rel="noopener">GitHub</a>
+  </div>
   <p class="when">+91 8800679948 · Ghaziabad, UP</p>
 </div></footer>
 </body>
